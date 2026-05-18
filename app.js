@@ -137,6 +137,136 @@ const blueFlavourLines = [
   "The error is valid in its own way."
 ];
 
+const redFortuneFlavourLines = [
+  "The keyboard knows.",
+  "The cursor has filed this under evidence.",
+  "Something in the cache just moved.",
+  "A backup folder whispered agreement.",
+  "The terminal approves, which is worse.",
+  "The fan noise briefly sounded like laughter.",
+  "A hidden process nodded.",
+  "The semicolon remains missing.",
+  "The logs have started keeping secrets.",
+  "A background task has become too quiet."
+];
+
+const blueFortuneFlavourLines = [
+  "Breathe in. Commit out.",
+  "The bug is processing its feelings.",
+  "The syntax is on a healing journey.",
+  "The cache has chosen peace.",
+  "The database is manifesting better indexes.",
+  "The cursor is emotionally available.",
+  "The stack trace needs kindness.",
+  "The compiler is trying its best.",
+  "The API is setting boundaries.",
+  "The merge conflict is seeking harmony."
+];
+
+const redUnknownCommandLines = [
+  "The terminal will remember this.",
+  "A tiny shadow wrote that down.",
+  "The command has been sent to the basement.",
+  "That input made the scrollbar nervous.",
+  "The machine pretended not to enjoy that.",
+  "A printer screamed quietly in the distance.",
+  "The logs are now slightly cursed.",
+  "The keyboard has concerns.",
+  "The cursor paused for legal reasons.",
+  "The shell has reported this to nobody you can prove exists."
+];
+
+const blueUnknownCommandLines = [
+  "That command is on its own journey.",
+  "The terminal honours the attempt.",
+  "No judgement. Only vibes.",
+  "The syntax was brave, if not correct.",
+  "That command is currently finding itself.",
+  "The shell has chosen compassion.",
+  "The input was spiritually valid.",
+  "The compiler sends gentle boundaries.",
+  "The command may return when it is ready.",
+  "The terminal accepts your creative spelling."
+];
+
+const redAchievementLines = [
+  "Achievement unlocked: you found something that was not meant to be found.",
+  "Achievement unlocked: suspicious curiosity detected.",
+  "Achievement unlocked: the hidden folder noticed you.",
+  "Achievement unlocked: curiosity has consequences.",
+  "Achievement unlocked: secret accessed, alibi pending.",
+  "Achievement unlocked: the terminal blinked first.",
+  "Achievement unlocked: forbidden button energy confirmed.",
+  "Achievement unlocked: the machine approves too much.",
+  "Achievement unlocked: something behind the UI applauded.",
+  "Achievement unlocked: the logs have become interested."
+];
+
+const blueAchievementLines = [
+  "Achievement unlocked: inner peace, probably cached.",
+  "Achievement unlocked: emotional support syntax discovered.",
+  "Achievement unlocked: the vibes compiled.",
+  "Achievement unlocked: spiritually valid interaction.",
+  "Achievement unlocked: your aura passed linting.",
+  "Achievement unlocked: calm commit energy detected.",
+  "Achievement unlocked: the bug forgave you.",
+  "Achievement unlocked: wholesome nonsense confirmed.",
+  "Achievement unlocked: the terminal has accepted your journey.",
+  "Achievement unlocked: gentle chaos successfully rendered."
+];
+
+const redCoffeeLines = [
+  "The mug is now legally haunted.",
+  "The coffee stared back.",
+  "The caffeine has accepted a darker purpose.",
+  "The kettle knows what you pushed.",
+  "The beans were compiled in debug mode.",
+  "The mug has joined the incident report.",
+  "The espresso shot contains warnings.",
+  "The break room lights flickered.",
+  "The spoon was never found.",
+  "The steam briefly formed an error message."
+];
+
+const blueCoffeeLines = [
+  "The mug is centred and emotionally hydrated.",
+  "The beans are aligning their chakras.",
+  "The kettle is holding space.",
+  "The caffeine has chosen a gentle path.",
+  "The mug is practising self-care.",
+  "The steam is manifesting clean code.",
+  "The coffee forgives the merge conflict.",
+  "The spoon is vibing peacefully.",
+  "The espresso has released attachment to outcomes.",
+  "The break room energy is now deployable."
+];
+
+const redBugLines = [
+  "The bugs are laughing too.",
+  "The bugs have elected a spokesperson.",
+  "The debugger refused to enter that room.",
+  "The stack trace grew teeth.",
+  "The issue tracker just locked itself.",
+  "The bug report is breathing.",
+  "QA saw this coming.",
+  "The breakpoint looked scared.",
+  "The console backed away slowly.",
+  "The error message knows your name."
+];
+
+const blueBugLines = [
+  "The bugs are just misunderstood features.",
+  "The debugger is listening without judgement.",
+  "The stack trace is expressing itself.",
+  "The issue tracker needs softer language.",
+  "The bug is valid in its own way.",
+  "The breakpoint is taking a mindful pause.",
+  "QA is sending calming thoughts.",
+  "The error message is doing shadow work.",
+  "The exception is processing its childhood.",
+  "The console is holding space for ambiguity."
+];
+
 const redPillPopups = [
   "SYSTEM NOTICE: The cursor blinked when you looked away.",
   "BACKGROUND TASK: Teaching the printer Latin.",
@@ -161,6 +291,99 @@ const bluePillPopups = [
   "SYSTEM NOTE: CPU has gone for a little walk.",
   "ALERT: Cache cleared for spiritual reasons.",
   "PROCESS STARTED: manifesting_success.exe"
+];
+
+const massiveDeveloperWarnings = [
+  {
+    label: "Critical Developer Alert",
+    title: "Production has detected confidence",
+    body:
+      "The system noticed the phrase “this should be a quick fix” and has escalated the incident. Three unrelated bugs have been created for balance.",
+    action:
+      "Suggested action: step away from the keyboard, drink water, and do not rename any more CSS classes.",
+    code: "FRIDAY_DEPLOYMENT_NEAR_MISS"
+  },
+  {
+    label: "Emergency Build Warning",
+    title: "Works on my machine detected",
+    body:
+      "Localhost has filed for witness protection. Production would like to remind you that vibes are not a deployment strategy.",
+    action:
+      "Suggested action: write one test, then pretend you planned to do that all along.",
+    code: "LOCALHOST_FALSE_CONFIDENCE"
+  },
+  {
+    label: "Severe CSS Incident",
+    title: "A div has escaped containment",
+    body:
+      "The layout was last seen floating 300 pixels to the left while claiming it was technically centred. Flexbox denies responsibility.",
+    action:
+      "Suggested action: stop adding position absolute until someone senior arrives.",
+    code: "DIV_CONTAINMENT_FAILURE"
+  },
+  {
+    label: "Runtime Panic",
+    title: "Undefined is not a strategy",
+    body:
+      "The application attempted to access a property of undefined. Undefined has declined to comment and is currently unavailable.",
+    action:
+      "Suggested action: check the object exists before emotionally committing to dot notation.",
+    code: "NULLISH_EMOTIONAL_DAMAGE"
+  },
+  {
+    label: "Dependency Advisory",
+    title: "NPM has entered the group chat",
+    body:
+      "One tiny package has installed 481 dependencies, two philosophical problems, and a package called left-pad-but-worse.",
+    action:
+      "Suggested action: do not run npm audit unless you are emotionally prepared.",
+    code: "DEPENDENCY_LASAGNE"
+  },
+  {
+    label: "Database Warning",
+    title: "Query returned your life choices",
+    body:
+      "The database found no matching rows, but did return several concerns about naming conventions and that one migration you forgot.",
+    action:
+      "Suggested action: check the WHERE clause before blaming Supabase, Postgres, or the moon.",
+    code: "WHERE_CLAUSE_TRUST_ISSUE"
+  },
+  {
+    label: "Git Emergency",
+    title: "Merge conflict has achieved sentience",
+    body:
+      "Git found two versions of the truth and has decided you must now become a historian with keyboard shortcuts.",
+    action:
+      "Suggested action: read the conflict markers slowly. Panic after saving.",
+    code: "CONFLICT_MARKER_CEREMONY"
+  },
+  {
+    label: "Frontend Stability Alert",
+    title: "The button moved again",
+    body:
+      "A button that was perfectly aligned yesterday has migrated south-east after one harmless CSS improvement.",
+    action:
+      "Suggested action: inspect element, sigh professionally, and blame margin collapse.",
+    code: "BUTTON_MIGRATION_EVENT"
+  },
+  {
+    label: "Code Review Warning",
+    title: "Reviewer has requested changes",
+    body:
+      "The comment says “small suggestion”, but the suggestion is a complete architectural redesign wearing a polite hat.",
+    action:
+      "Suggested action: reply “good point” while staring through the monitor.",
+    code: "POLITE_ARCHITECTURE_GRENADE"
+  },
+  {
+    label: "AI Pairing Incident",
+    title: "Assistant generated confidence",
+    body:
+      "The AI produced code that looked correct, sounded correct, and then immediately introduced a bug with excellent grammar.",
+    action:
+      "Suggested action: trust, but console.log.",
+    code: "SYNTACTICALLY_CONFIDENT_NONSENSE"
+  }
 ];
 
 const matrixRainTokens = [
@@ -224,6 +447,7 @@ const typingSpeed = 36;
 const bootLineDelay = 380;
 const outputLineDelay = 180;
 const scrollLockDistance = 48;
+const repeatCooldownCount = 5;
 
 let commandHistory = [];
 let commandHistoryIndex = -1;
@@ -242,7 +466,7 @@ let audioContext = null;
 let lastSoundTime = 0;
 
 let responseMood = "normal";
-let lastPickedIndexes = {};
+let recentPickedIndexes = {};
 
 let matrixCanvas = null;
 let matrixContext = null;
@@ -251,6 +475,8 @@ let matrixDrops = [];
 let matrixColumnWidth = 16;
 let matrixLastFrameTime = 0;
 let matrixEggs = [];
+let massiveWarningShown = false;
+
 const matrixFrameInterval = 55;
 
 function queueTimer(callback, delay) {
@@ -270,7 +496,7 @@ function wait(delay) {
   });
 }
 
-function getRandomNoRepeat(items, key) {
+function getRandomNoRepeat(items, key, cooldown = repeatCooldownCount) {
   if (!items || items.length === 0) {
     return "";
   }
@@ -279,14 +505,23 @@ function getRandomNoRepeat(items, key) {
     return items[0];
   }
 
-  let nextIndex = Math.floor(Math.random() * items.length);
+  const recentIndexes = recentPickedIndexes[key] || [];
+  const effectiveCooldown = Math.min(cooldown, items.length - 1);
 
-  while (nextIndex === lastPickedIndexes[key]) {
-    nextIndex = Math.floor(Math.random() * items.length);
-  }
+  const availableIndexes = items
+    .map((_, index) => index)
+    .filter((index) => !recentIndexes.slice(-effectiveCooldown).includes(index));
 
-  lastPickedIndexes[key] = nextIndex;
-  return items[nextIndex];
+  const pool =
+    availableIndexes.length > 0 ? availableIndexes : items.map((_, index) => index);
+
+  const selectedIndex = pool[Math.floor(Math.random() * pool.length)];
+
+  recentPickedIndexes[key] = [...recentIndexes, selectedIndex].slice(
+    -effectiveCooldown
+  );
+
+  return items[selectedIndex];
 }
 
 function getActiveRandomEvents() {
@@ -464,7 +699,7 @@ function decorateMoodLine(line) {
     return cleanLine;
   }
 
-  const shouldAddFlavour = Math.random() < 0.32;
+  const shouldAddFlavour = Math.random() < 0.42;
 
   if (responseMood === "sinister") {
     if (cleanLine.startsWith("Available commands:")) {
@@ -476,39 +711,39 @@ function decorateMoodLine(line) {
     }
 
     if (cleanLine.startsWith("Theme set to")) {
-      return `${cleanLine} Something in the walls agrees.`;
+      return `${cleanLine} ${getRandomNoRepeat(redFlavourLines, "redThemeFlavour")}`;
     }
 
     if (cleanLine.startsWith("Download complete")) {
-      return `${cleanLine} No evidence remains. Convenient.`;
+      return `${cleanLine} ${getRandomNoRepeat(redFlavourLines, "redDownloadFlavour")}`;
     }
 
     if (cleanLine.startsWith("Command not recognised")) {
-      return `${cleanLine}. The terminal will remember this.`;
+      return `${cleanLine}. ${getRandomNoRepeat(redUnknownCommandLines, "redUnknownCommand")}`;
     }
 
     if (cleanLine.startsWith("Type 'help'")) {
-      return `${cleanLine} While you still can.`;
+      return `${cleanLine} ${getRandomNoRepeat(redFlavourLines, "redHelpFlavour")}`;
     }
 
     if (cleanLine.startsWith("Fortune:")) {
-      return `${cleanLine} The keyboard knows.`;
+      return `${cleanLine} ${getRandomNoRepeat(redFortuneFlavourLines, "redFortuneFlavour")}`;
     }
 
     if (cleanLine.startsWith("Achievement unlocked")) {
-      return "Achievement unlocked: you found something that was not meant to be found.";
+      return getRandomNoRepeat(redAchievementLines, "redAchievement");
     }
 
     if (lowerLine.includes("coffee")) {
-      return `${cleanLine} The mug is now legally haunted.`;
+      return `${cleanLine} ${getRandomNoRepeat(redCoffeeLines, "redCoffee")}`;
     }
 
     if (lowerLine.includes("bugs") || lowerLine.includes("debugging")) {
-      return `${cleanLine} The bugs are laughing too.`;
+      return `${cleanLine} ${getRandomNoRepeat(redBugLines, "redBug")}`;
     }
 
     return shouldAddFlavour
-      ? `${cleanLine} ${getRandomNoRepeat(redFlavourLines, "redFlavour")}`
+      ? `${cleanLine} ${getRandomNoRepeat(redFlavourLines, "redGeneralFlavour")}`
       : cleanLine;
   }
 
@@ -522,39 +757,39 @@ function decorateMoodLine(line) {
     }
 
     if (cleanLine.startsWith("Theme set to")) {
-      return `${cleanLine} The colours feel emotionally available.`;
+      return `${cleanLine} ${getRandomNoRepeat(blueFlavourLines, "blueThemeFlavour")}`;
     }
 
     if (cleanLine.startsWith("Download complete")) {
-      return `${cleanLine} The file has found itself.`;
+      return `${cleanLine} ${getRandomNoRepeat(blueFlavourLines, "blueDownloadFlavour")}`;
     }
 
     if (cleanLine.startsWith("Command not recognised")) {
-      return `${cleanLine}. That command is on its own journey.`;
+      return `${cleanLine}. ${getRandomNoRepeat(blueUnknownCommandLines, "blueUnknownCommand")}`;
     }
 
     if (cleanLine.startsWith("Type 'help'")) {
-      return `${cleanLine} Let the path unfold.`;
+      return `${cleanLine} ${getRandomNoRepeat(blueFlavourLines, "blueHelpFlavour")}`;
     }
 
     if (cleanLine.startsWith("Fortune:")) {
-      return `${cleanLine} Breathe in. Commit out.`;
+      return `${cleanLine} ${getRandomNoRepeat(blueFortuneFlavourLines, "blueFortuneFlavour")}`;
     }
 
     if (cleanLine.startsWith("Achievement unlocked")) {
-      return "Achievement unlocked: inner peace, probably cached.";
+      return getRandomNoRepeat(blueAchievementLines, "blueAchievement");
     }
 
     if (lowerLine.includes("coffee")) {
-      return `${cleanLine} The mug is centred and emotionally hydrated.`;
+      return `${cleanLine} ${getRandomNoRepeat(blueCoffeeLines, "blueCoffee")}`;
     }
 
     if (lowerLine.includes("bugs") || lowerLine.includes("debugging")) {
-      return `${cleanLine} The bugs are just misunderstood features.`;
+      return `${cleanLine} ${getRandomNoRepeat(blueBugLines, "blueBug")}`;
     }
 
     return shouldAddFlavour
-      ? `${cleanLine} ${getRandomNoRepeat(blueFlavourLines, "blueFlavour")}`
+      ? `${cleanLine} ${getRandomNoRepeat(blueFlavourLines, "blueGeneralFlavour")}`
       : cleanLine;
   }
 
@@ -630,6 +865,217 @@ async function maybeShowMoodPopup(force = false) {
       popup.parentNode.removeChild(popup);
     }
   }, 2100);
+}
+
+function ensureWarningAnimationStyles() {
+  if (document.getElementById("developer-warning-animation-styles")) {
+    return;
+  }
+
+  const style = document.createElement("style");
+  style.id = "developer-warning-animation-styles";
+  style.textContent = `
+    @keyframes warningClosePulse {
+      0% {
+        transform: rotate(0deg) scale(1);
+        text-shadow: 0 0 8px rgba(255, 69, 69, 0.7);
+      }
+
+      50% {
+        transform: rotate(3deg) scale(1.16);
+        text-shadow: 0 0 18px rgba(255, 69, 69, 1);
+      }
+
+      100% {
+        transform: rotate(0deg) scale(1);
+        text-shadow: 0 0 8px rgba(255, 69, 69, 0.7);
+      }
+    }
+
+    @keyframes warningButtonGlow {
+      0%, 100% {
+        box-shadow: 0 0 10px rgba(255, 69, 69, 0.28), inset 0 0 10px rgba(255, 69, 69, 0.1);
+      }
+
+      50% {
+        box-shadow: 0 0 22px rgba(255, 69, 69, 0.62), inset 0 0 18px rgba(255, 69, 69, 0.22);
+      }
+    }
+
+    @keyframes warningGlitchNudge {
+      0%, 92%, 100% {
+        transform: translate(0, 0);
+      }
+
+      94% {
+        transform: translate(1px, -1px);
+      }
+
+      96% {
+        transform: translate(-1px, 1px);
+      }
+
+      98% {
+        transform: translate(1px, 1px);
+      }
+    }
+  `;
+
+  document.head.appendChild(style);
+}
+
+function showMassiveDeveloperWarning(force = false) {
+  if (!force && massiveWarningShown) {
+    return false;
+  }
+
+  if (!force && Math.random() > 0.18) {
+    return false;
+  }
+
+  if (!force) {
+    massiveWarningShown = true;
+  }
+
+  ensureWarningAnimationStyles();
+
+  const warningData = getRandomNoRepeat(
+    massiveDeveloperWarnings,
+    force ? "manualMassiveWarnings" : "automaticMassiveWarnings"
+  );
+
+  const overlay = document.createElement("div");
+  const warning = document.createElement("div");
+  const closeButton = document.createElement("button");
+  const closeIcon = document.createElement("span");
+  const content = document.createElement("div");
+
+  closeButton.type = "button";
+  closeButton.setAttribute("aria-label", "Close warning");
+
+  closeIcon.textContent = "×";
+  closeIcon.style.display = "block";
+  closeIcon.style.pointerEvents = "none";
+  closeIcon.style.animation =
+    "warningClosePulse 1.25s infinite ease-in-out, warningGlitchNudge 2.1s infinite steps(1)";
+
+  closeButton.appendChild(closeIcon);
+
+  closeButton.style.position = "absolute";
+  closeButton.style.top = "12px";
+  closeButton.style.right = "12px";
+  closeButton.style.zIndex = "5";
+  closeButton.style.width = "48px";
+  closeButton.style.height = "48px";
+  closeButton.style.display = "grid";
+  closeButton.style.placeItems = "center";
+  closeButton.style.border = "1px solid rgba(255, 107, 107, 0.95)";
+  closeButton.style.borderRadius = "999px";
+  closeButton.style.background = "rgba(0, 0, 0, 0.86)";
+  closeButton.style.color = "#ff8a8a";
+  closeButton.style.font = "34px Consolas, Monaco, 'Courier New', monospace";
+  closeButton.style.lineHeight = "1";
+  closeButton.style.cursor = "pointer";
+  closeButton.style.pointerEvents = "auto";
+  closeButton.style.padding = "0";
+  closeButton.style.animation = "warningButtonGlow 1.4s infinite ease-in-out";
+  closeButton.style.transition =
+    "background 160ms ease, color 160ms ease, border-color 160ms ease";
+
+  closeButton.addEventListener("mouseenter", function () {
+    closeButton.style.background = "rgba(255, 69, 69, 0.26)";
+    closeButton.style.color = "#ffffff";
+    closeButton.style.borderColor = "#ffffff";
+  });
+
+  closeButton.addEventListener("mouseleave", function () {
+    closeButton.style.background = "rgba(0, 0, 0, 0.86)";
+    closeButton.style.color = "#ff8a8a";
+    closeButton.style.borderColor = "rgba(255, 107, 107, 0.95)";
+  });
+
+  closeButton.addEventListener("mousedown", function () {
+    closeButton.style.background = "rgba(255, 69, 69, 0.42)";
+  });
+
+  closeButton.addEventListener("mouseup", function () {
+    closeButton.style.background = "rgba(255, 69, 69, 0.26)";
+  });
+
+  content.innerHTML = `
+    <div style="font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.82; padding-right: 58px;">
+      ${warningData.label}
+    </div>
+
+    <div style="margin-top: 10px; padding-right: 58px; font-size: clamp(1.5rem, 4vw, 3rem); line-height: 0.95; text-transform: uppercase;">
+      ${warningData.title}
+    </div>
+
+    <div style="margin-top: 18px; font-size: 0.95rem; line-height: 1.65;">
+      ${warningData.body}
+    </div>
+
+    <div style="margin-top: 16px; font-size: 0.88rem; line-height: 1.6;">
+      ${warningData.action}
+    </div>
+
+    <div style="margin-top: 18px; font-size: 0.76rem; opacity: 0.75;">
+      Error code: ${warningData.code}
+    </div>
+  `;
+
+  overlay.style.position = "fixed";
+  overlay.style.inset = "0";
+  overlay.style.zIndex = "10000";
+  overlay.style.display = "grid";
+  overlay.style.placeItems = "center";
+  overlay.style.padding = "16px";
+  overlay.style.pointerEvents = "auto";
+
+  warning.style.position = "relative";
+  warning.style.width = "min(760px, calc(100vw - 32px))";
+  warning.style.padding = "28px";
+  warning.style.border = "2px solid #ff4545";
+  warning.style.borderRadius = "18px";
+  warning.style.background = "rgba(8, 0, 0, 0.96)";
+  warning.style.color = "#ff6b6b";
+  warning.style.font = "Consolas, Monaco, 'Courier New', monospace";
+  warning.style.boxShadow =
+    "0 0 36px rgba(255, 69, 69, 0.48), inset 0 0 28px rgba(255, 69, 69, 0.12)";
+  warning.style.textShadow = "0 0 10px rgba(255, 69, 69, 0.5)";
+  warning.style.pointerEvents = "auto";
+  warning.style.opacity = "0";
+  warning.style.transform = "translateY(-10px) scale(0.96)";
+  warning.style.transition = "opacity 220ms ease, transform 220ms ease";
+
+  warning.appendChild(closeButton);
+  warning.appendChild(content);
+  overlay.appendChild(warning);
+  document.body.appendChild(overlay);
+
+  requestAnimationFrame(() => {
+    warning.style.opacity = "1";
+    warning.style.transform = "translateY(0) scale(1)";
+  });
+
+  const dismissWarning = () => {
+    warning.style.opacity = "0";
+    warning.style.transform = "translateY(10px) scale(0.96)";
+
+    queueTimer(() => {
+      if (overlay.parentNode) {
+        overlay.parentNode.removeChild(overlay);
+      }
+    }, 260);
+  };
+
+  closeButton.addEventListener("click", function (event) {
+    event.preventDefault();
+    event.stopPropagation();
+    dismissWarning();
+  });
+
+  return true;
 }
 
 function typeText(text, options = {}) {
@@ -990,6 +1436,7 @@ async function runCommand(command) {
         "  download      Run fake download progress",
         "  nuke          Start a very fake 10 second countdown",
         "  ai            Attempt to outsource world domination",
+        "  warning       Show a massive developer warning",
         "  events on     Enable random system events",
         "  events off    Disable random system events",
         "  sound on      Enable typing sound",
@@ -999,14 +1446,14 @@ async function runCommand(command) {
         "  theme blue    Set blue CRT theme",
         "  theme red     Set red CRT theme",
         "",
-        "  Easter eggs:",
+        "Easter eggs:",
         "  sudo",
         "  red pill",
         "  blue pill",
         "  coffee",
         "  panic",
         "  secret",
-        "  matrix",
+        "  matrix"
       ]);
       break;
 
@@ -1020,6 +1467,8 @@ async function runCommand(command) {
         `  response mood: ${responseMood}`,
         `  random events: ${randomEventsEnabled ? "enabled" : "disabled"}`,
         `  typing sound: ${soundEnabled ? "enabled" : "disabled"}`,
+        `  massive warning: ${massiveWarningShown ? "already triggered" : "armed"}`,
+        "  repeat protection: last 5 appearances blocked where possible",
         "  seriousness level: extremely low"
       ]);
       break;
@@ -1063,6 +1512,13 @@ async function runCommand(command) {
           suspiciousPause: true
         }
       );
+      break;
+
+    case "warning":
+    case "warn":
+    case "alert":
+      showMassiveDeveloperWarning(true);
+      await typeOutput("[WARN] Manual developer panic box deployed.");
       break;
 
     case "nuke":
@@ -1525,13 +1981,17 @@ function startRandomEvents() {
       !isPassiveTyping &&
       !commandRunning
     ) {
-      const eventPool = getActiveRandomEvents();
-      const eventKey = `random-event-${responseMood}`;
+      const massiveWarningDisplayed = showMassiveDeveloperWarning(false);
 
-      await typePassiveOutput(getRandomNoRepeat(eventPool, eventKey), {
-        speed: 18,
-        lineDelay: 100
-      });
+      if (!massiveWarningDisplayed) {
+        const eventPool = getActiveRandomEvents();
+        const eventKey = `random-event-${responseMood}`;
+
+        await typePassiveOutput(getRandomNoRepeat(eventPool, eventKey), {
+          speed: 18,
+          lineDelay: 100
+        });
+      }
     }
 
     startRandomEvents();
