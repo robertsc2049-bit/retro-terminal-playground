@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>CRT Terminal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-green">
+  <main class="screen-wrap">
+    <section class="crt-screen" aria-label="CRT terminal display">
+      <div class="crt-content">
+        <p class="eyebrow">SYSTEM ONLINE</p>
+
+        <h1>RETRO TERMINAL</h1>
+
+        <p>
+          Signal locked. Display calibrated. Visual layer active.
+        </p>
+
+        <div class="terminal-panel" aria-label="Live terminal panel">
+          <div class="terminal-controls">
+            <span class="terminal-label">COMMAND SHELL</span>
+
+            <button class="sound-chip" id="soundChip" type="button" aria-pressed="false">
+              SOUND OFF
+            </button>
+          </div>
+
+          <div class="terminal-box" id="terminalBox" aria-label="Live terminal output">
+            <pre id="terminalOutput"></pre>
+
+            <form class="command-line" id="commandForm" autocomplete="off">
+              <span class="prompt">operator@terminal:~$</span>
+              <input
+                id="commandInput"
+                type="text"
+                aria-label="Terminal command input"
+                spellcheck="false"
+                disabled
+              />
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
